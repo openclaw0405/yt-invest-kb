@@ -1,0 +1,37 @@
+{
+  "generated_at": "demo",
+  "entries": [
+    {
+      "id": 1,
+      "title": "Oil shock & supply chain risk (demo)",
+      "source_name": "etnet / YouTube",
+      "source_url": "https://www.youtube.com/watch?v=RU2Dih46TeU",
+      "date": "2026-03-20",
+      "summary_short": "Middle East conflict can create oil price dislocations and propagate supply-chain risk across chips/chemicals/food.",
+      "summary_long": "Demo entry. In the full app you add notes manually (core workflow), and optionally attach a YouTube link as evidence/reference.",
+      "key_points": [
+        "Watch for oil supply disruption vs demand destruction dynamics.",
+        "Second-order effects: chemicals, logistics, semiconductors, food costs.",
+        "Focus on catalysts and invalidation points for each thesis."
+      ],
+      "bull_points": ["Energy producers may benefit from higher realized prices."],
+      "bear_points": ["Policy intervention / SPR release can cap price spikes."],
+      "catalysts": ["Escalation headlines; shipping route disruptions."],
+      "risks": ["Reversal risk when conflict de-escalates."],
+      "open_questions": ["Which companies have the highest sensitivity to input-cost inflation?"],
+      "tags": ["oil", "macro", "supply chain"],
+      "companies": [{"id": 1, "name": "DemoCo", "ticker": "DEMO"}],
+      "sectors": [{"id": 1, "name": "Energy"}],
+      "themes": [{"id": 1, "name": "Macro"}]
+    }
+  ],
+  "companies": [
+    {"id": 1, "name": "DemoCo", "ticker": "DEMO", "entry_ids": [1], "entry_count": 1}
+  ],
+  "sectors": [
+    {"id": 1, "name": "Energy", "entry_ids": [1], "company_ids": [1], "entry_count": 1}
+  ],
+  "themes": [
+    {"id": 1, "name": "Macro", "entry_ids": [1], "entry_count": 1}
+  ]
+}
